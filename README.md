@@ -64,3 +64,8 @@ Enables dynamic dashboard exploration
 4. Designed dashboard layout for clarity
 5. Connected slicers for interactivity
 6. Finalized presentation-ready dashboard
+
+## Files Included
+- Excel Dashboard File
+- <a href="https://www.kaggle.com/datasets/thedatasetengineer/indian-web-series-user-ratings"> Dataset </a>
+- ![Dashboard Preview](Dashboard.png)
